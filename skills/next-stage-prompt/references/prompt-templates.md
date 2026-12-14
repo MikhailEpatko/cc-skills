@@ -3,15 +3,15 @@
 ## write-spec → write-plan
 
 ````
-Используй скилл write-plan.
+Используй $write-plan для согласованной спецификации.
 
 @ai/<TASK-ID>/spec.md
 ````
 
-## write-plan → execute-plan
+## write-plan → executing-plans
 
 ````
-Используй скилл execute-plan.
+Выполни план через $executing-plans.
 
 @ai/<TASK-ID>/plan.md
 ````
